@@ -5,9 +5,3 @@ Add the following code to ThisWorkbook
 `    MyZoomAssignKeys`  
 `    Application.StatusBar = False`  
 `End Sub`  
-
-`Private Sub Workbook_Open()  
-    MyZoomAssignKeys  
-    Application.StatusBar = False  
-End Sub`
-
